@@ -116,7 +116,7 @@ http://127.0.0.1:5173
 Open a terminal inside the project folder:
 
 ```text
-C:\Users\solace_okere\Documents\Codex\2026-05-23\movie-search-app
+C:\Users\solace_okere\Documents\API project\testing\movie-search-app
 ```
 
 Then run:
